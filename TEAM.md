@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | | Võ Sỹ Thái Sơn | 2A202603623 | Ban 1: bộ máy quản trị AI, `ngay-09/ba-tuyen.csv` và mục “Bộ máy quản trị AI” trong Charter; đọc chéo chính sách của Ban 2. |
-| 2 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Ban 2: chính sách AI, `ngay-09/cam-su-dung.md` và `capstone/khung-ai/chinh-sach-ai.md`. |
+| 2 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Viết ba sử dụng bị cấm (`ngay-09/cam-su-dung.md`) và bản phác thảo chính sách AI (`capstone/khung-ai/chinh-sach-ai.md`); cập nhật ý “Chính sách AI” trong Charter. |
 | 3 | anhphongtrng | | | Tiếp nhận, sổ đăng ký AI, tự kiểm bài; đọc chéo đánh giá tác động của Bạn 4. |
 
 ## Vai trong ba chu trình và Lab 9
@@ -43,7 +43,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @chesschillchill
 
-- Việc đã làm: Phụ trách ba sử dụng bị cấm và bản phác thảo chính sách AI chín mục, đối chiếu với quy tắc phân cấp và bảng ba tuyến của Ban 1.
+- Việc đã làm: Viết ba sử dụng bị cấm, mỗi mục có lý do và cách kiểm; viết bản phác thảo chính sách AI chín mục, đối chiếu với quy tắc phân cấp và bảng ba tuyến; cập nhật ý “Chính sách AI” trong Charter.
 - Điều học được: Một mục cấm chỉ có tác dụng khi gọi tên được dữ liệu, quyết định và cách kiểm. Yêu cầu có người duyệt cũng chưa đủ: ở DriverFast v1, nhân viên chỉ đảo 2% đề xuất của mô hình, nên cần nhật ký để biết người duyệt có thật sự xem lại hay không.
 
 ### @anhphongtrng
