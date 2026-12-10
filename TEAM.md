@@ -12,6 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | | Võ Sỹ Thái Sơn | 2A202603623 | Ban 1: bộ máy quản trị AI, `ngay-09/ba-tuyen.csv` và mục “Bộ máy quản trị AI” trong Charter; đọc chéo chính sách của Ban 2. |
 | 2 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Ban 2: chính sách AI, `ngay-09/cam-su-dung.md` và `capstone/khung-ai/chinh-sach-ai.md`. |
+| 3 | anhphongtrng | | | Tiếp nhận, sổ đăng ký AI, tự kiểm bài; đọc chéo đánh giá tác động của Bạn 4. |
 
 ## Vai trong ba chu trình và Lab 9
 
@@ -19,10 +20,12 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba tuyến | | | |
-| Chu trình 2 · Chính sách và tiếp nhận | | | |
-| Chu trình 3 · Ủy ban quyết định | | | |
+| Chu trình 1 · Ba tuyến | | | @anhphongtrng |
+| Chu trình 2 · Chính sách và tiếp nhận | | @anhphongtrng | |
+| Chu trình 3 · Ủy ban quyết định | @anhphongtrng | | |
 | Lab 9 | | | |
+
+Trong Lab 9, @anhphongtrng rà soát các dòng tiếp nhận và đối chiếu với quy tắc phân cấp trước khi chốt sổ.
 
 ## INDIVIDUAL
 
@@ -42,3 +45,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Phụ trách ba sử dụng bị cấm và bản phác thảo chính sách AI chín mục, đối chiếu với quy tắc phân cấp và bảng ba tuyến của Ban 1.
 - Điều học được: Một mục cấm chỉ có tác dụng khi gọi tên được dữ liệu, quyết định và cách kiểm. Yêu cầu có người duyệt cũng chưa đủ: ở DriverFast v1, nhân viên chỉ đảo 2% đề xuất của mô hình, nên cần nhật ký để biết người duyệt có thật sự xem lại hay không.
+
+### @anhphongtrng
+
+- Việc đã làm: Hoàn thành bảng tiếp nhận bốn đề xuất và sổ đăng ký bảy hệ thống, soạn biên bản DriverFast v2 và chạy bộ tự kiểm ở các mốc nộp.
+- Điều học được: Tiếp nhận chỉ đưa hồ sơ vào luồng xét duyệt. Cấp nội bộ quyết định ai xét và cần bằng chứng gì; nếu hồ sơ thiếu kiểm định độc lập thì phải bổ sung trước khi quyết định.
+- Đọc chéo: Mẫu đánh giá tác động BonusFit chưa có nội dung để nhận xét. Khi có bản nháp, đối chiếu phạm vi tài xế, việc gửi mức thưởng tự động và phần tái sử dụng DPIA với phiếu T1. Kiểm tra mỗi tác động có biện pháp tương ứng, chức danh chịu trách nhiệm và điều kiện trình duyệt.
