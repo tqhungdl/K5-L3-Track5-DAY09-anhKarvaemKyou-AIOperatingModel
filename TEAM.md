@@ -36,7 +36,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm:
 - Điều học được:
 
-### Võ Sỹ Thái Sơn · 2A202603623
+### @SonVinUni
 
 - Việc đã làm: Xếp bảy vai CaseCo vào ba tuyến và cấp quản trị, đối chiếu quan hệ báo cáo để giữ độc lập cho nhóm kiểm định và kiểm toán nội bộ; viết mục bộ máy quản trị AI trong Charter; đọc chéo chính sách của Ban 2 và chỉ ra mục cấm bổ sung chưa có mã sàng lọc trong quy tắc tiếp nhận hiện hành.
 - Điều học được: Giám đốc nghiệp vụ ở tuyến 1 chịu trách nhiệm về cách dùng mô hình, còn nhóm kiểm định ở tuyến 2 cung cấp đánh giá độc lập để người có thẩm quyền phê duyệt. Kiểm toán nội bộ báo cáo lên cấp quản trị vì họ đánh giá cả tuyến 1 lẫn tuyến 2.
