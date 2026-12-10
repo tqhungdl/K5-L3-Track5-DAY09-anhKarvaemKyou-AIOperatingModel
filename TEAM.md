@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | SonVinUni | | | Bộ máy quản trị AI, `ngay-09/ba-tuyen.csv` và mục “Bộ máy quản trị AI” trong Charter. |
-| 2 | chesschillchill | | | Viết ba sử dụng bị cấm (`ngay-09/cam-su-dung.md`) và bản phác thảo chính sách AI (`capstone/khung-ai/chinh-sach-ai.md`); cập nhật ý “Chính sách AI” trong Charter. |
+| 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Bộ máy quản trị AI, `ngay-09/ba-tuyen.csv` và mục “Bộ máy quản trị AI” trong Charter. |
+| 2 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Viết ba sử dụng bị cấm (`ngay-09/cam-su-dung.md`) và bản phác thảo chính sách AI (`capstone/khung-ai/chinh-sach-ai.md`); cập nhật ý “Chính sách AI” trong Charter. |
 | 3 | anhphongtrng | | | Tiếp nhận, sổ đăng ký AI, tự kiểm bài. |
-| 4 | tqhungdl | | | Đánh giá tác động BonusFit (`ngay-09/danh-gia-tac-dong.md`), ghi chép và nguồn Lab 9 (`ngay-09/lab-9.md`), đánh giá tác động FaceCheck cho capstone (`capstone/khung-ai/danh-gia-tac-dong.md`). |
+| 4 | tqhungdl | Trần Quang Hưng | 2A202603767 | Đánh giá tác động BonusFit (`ngay-09/danh-gia-tac-dong.md`), ghi chép và nguồn Lab 9 (`ngay-09/lab-9.md`), đánh giá tác động FaceCheck cho capstone (`capstone/khung-ai/danh-gia-tac-dong.md`). |
 
 
 ## Vai trong ba chu trình và Lab 9
@@ -36,7 +36,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm:
 - Điều học được:
 
-### @SonVinUni
+### Võ Sỹ Thái Sơn · 2A202603623
 
 - Việc đã làm: Xếp bảy vai CaseCo vào ba tuyến và cấp quản trị, đối chiếu quan hệ báo cáo để giữ độc lập cho nhóm kiểm định và kiểm toán nội bộ; viết mục bộ máy quản trị AI trong Charter; đọc chéo chính sách của Ban 2 và chỉ ra mục cấm bổ sung chưa có mã sàng lọc trong quy tắc tiếp nhận hiện hành.
 - Điều học được: Giám đốc nghiệp vụ ở tuyến 1 chịu trách nhiệm về cách dùng mô hình, còn nhóm kiểm định ở tuyến 2 cung cấp đánh giá độc lập để người có thẩm quyền phê duyệt. Kiểm toán nội bộ báo cáo lên cấp quản trị vì họ đánh giá cả tuyến 1 lẫn tuyến 2.
