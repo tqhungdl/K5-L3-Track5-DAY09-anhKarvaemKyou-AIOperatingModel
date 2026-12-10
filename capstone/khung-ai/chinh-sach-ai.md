@@ -62,7 +62,7 @@ CaseCo không dùng AI để:
 5. Thu thập ảnh khuôn mặt không chọn lọc từ internet hay camera để xây dữ liệu nhận dạng (CM4).
 6. Thao túng người dùng bằng kỹ thuật họ không nhận ra để họ làm điều có hại cho chính họ, như nhận cuốc khi đã quá giờ lái an toàn (CM5).
 
-Lý do và cách kiểm của ba mục đầu: [ba sử dụng bị cấm](../../ngay-09/cam-su-dung.md). Đề xuất vi phạm mục 3 bị từ chối cho đến khi thiết kế lại có bước người duyệt.
+Lý do và cách kiểm của ba mục đầu: [ba sử dụng bị cấm](../../ngay-09/cam-su-dung.md). Mục 3 chưa có mã sàng lọc trong quy tắc tiếp nhận hiện hành nên không gán `CAM/R0`: đề xuất vẫn được phân cấp (`CAP_3` theo R3b), và Ủy ban không phê duyệt khi thiết kế chưa có bước người duyệt.
 
 ## 7. Sổ đăng ký và tiếp nhận
 
