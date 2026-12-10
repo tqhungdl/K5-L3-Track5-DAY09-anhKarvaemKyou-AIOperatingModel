@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Bộ máy quản trị AI, `ngay-09/ba-tuyen.csv` và mục “Bộ máy quản trị AI” trong Charter. |
 | 2 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Viết ba sử dụng bị cấm (`ngay-09/cam-su-dung.md`) và bản phác thảo chính sách AI (`capstone/khung-ai/chinh-sach-ai.md`); cập nhật ý “Chính sách AI” trong Charter. |
-| 3 | anhphongtrng | | | Tiếp nhận, sổ đăng ký AI, tự kiểm bài. |
+| 3 | anhphongtrng | Trần Nguyễn Anh Phong | 2A202603629 | Tiếp nhận, sổ đăng ký AI, tự kiểm bài. |
 | 4 | tqhungdl | Trần Quang Hưng | 2A202603767 | Đánh giá tác động BonusFit (`ngay-09/danh-gia-tac-dong.md`), ghi chép và nguồn Lab 9 (`ngay-09/lab-9.md`), đánh giá tác động FaceCheck cho capstone (`capstone/khung-ai/danh-gia-tac-dong.md`). |
 
 
