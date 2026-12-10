@@ -50,7 +50,6 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Hoàn thành bảng tiếp nhận bốn đề xuất và sổ đăng ký bảy hệ thống, soạn biên bản DriverFast v2 và chạy bộ tự kiểm ở các mốc nộp.
 - Điều học được: Tiếp nhận chỉ đưa hồ sơ vào luồng xét duyệt. Cấp nội bộ quyết định ai xét và cần bằng chứng gì; nếu hồ sơ thiếu kiểm định độc lập thì phải bổ sung trước khi quyết định.
-- Đọc chéo: Mẫu đánh giá tác động BonusFit chưa có nội dung để nhận xét. Khi có bản nháp, đối chiếu phạm vi tài xế, việc gửi mức thưởng tự động và phần tái sử dụng DPIA với phiếu T1. Kiểm tra mỗi tác động có biện pháp tương ứng, chức danh chịu trách nhiệm và điều kiện trình duyệt.
 
 ### @tqhungdl
 
